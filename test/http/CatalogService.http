@@ -1,0 +1,7 @@
+###
+
+GET http://localhost:4004/odata/v4/expense/expense
+###
+GET http://localhost:4004/odata/v4/expense/totalExpense
+###
+GET http://localhost:4004/odata/v4/expense/CategoryWiseTotal
